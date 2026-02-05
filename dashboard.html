@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Wiz Tech Solutions</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-wizard"></i>
+                <h1>Wiz Tech Solutions</h1>
+            </div>
+            <div class="nav-menu">
+                <a href="dashboard.html" class="nav-link active"><i class="fas fa-home"></i> Dashboard</a>
+                <a href="services.html" class="nav-link"><i class="fas fa-cogs"></i> Services</a>
+                <a href="projects.html" class="nav-link"><i class="fas fa-project-diagram"></i> Projects</a>
+                <a href="team.html" class="nav-link"><i class="fas fa-users"></i> Team</a>
+                <a href="profile.html" class="nav-link"><i class="fas fa-user-circle"></i> Profile</a>
+            </div>
+            <div class="nav-profile">
+                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
+                     alt="Profile Picture" class="profile-pic" id="profilePic">
+                <div class="profile-info">
+                    <span id="userName">User</span>
+                    <a href="index.html" class="logout-btn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="dashboard-main">
+        <div class="dashboard-container">
+            <!-- Welcome Section -->
+            <section class="welcome-section">
+                <div class="welcome-card">
+                    <h2>Welcome to Wiz Tech Solutions Dashboard</h2>
+                    <p>Your central hub for managing projects, teams, and technology solutions.</p>
+                    <div class="stats">
+                        <div class="stat-card">
+                            <i class="fas fa-project-diagram"></i>
+                            <h3>12</h3>
+                            <p>Active Projects</p>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fas fa-tasks"></i>
+                            <h3>47</h3>
+                            <p>Tasks Completed</p>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fas fa-users"></i>
+                            <h3>8</h3>
+                            <p>Team Members</p>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fas fa-chart-line"></i>
+                            <h3>96%</h3>
+                            <p>Client Satisfaction</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Quick Actions -->
+            <section class="quick-actions">
+                <h2><i class="fas fa-bolt"></i> Quick Actions</h2>
+                <div class="action-grid">
+                    <a href="new-project.html" class="action-card">
+                        <i class="fas fa-plus-circle"></i>
+                        <h3>New Project</h3>
+                        <p>Create a new project</p>
+                    </a>
+                    <a href="reports.html" class="action-card">
+                        <i class="fas fa-chart-bar"></i>
+                        <h3>View Reports</h3>
+                        <p>Analytics & insights</p>
+                    </a>
+                    <a href="team.html" class="action-card">
+                        <i class="fas fa-user-plus"></i>
+                        <h3>Add Team Member</h3>
+                        <p>Invite new member</p>
+                    </a>
+                    <a href="settings.html" class="action-card">
+                        <i class="fas fa-cog"></i>
+                        <h3>Settings</h3>
+                        <p>Configure system</p>
+                    </a>
+                </div>
+            </section>
+
+            <!-- Recent Activity -->
+            <section class="recent-activity">
+                <h2><i class="fas fa-history"></i> Recent Activity</h2>
+                <div class="activity-list">
+                    <div class="activity-item">
+                        <div class="activity-icon success">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <div class="activity-content">
+                            <h4>Project "Nexus" completed</h4>
+                            <p>Just now • The Nexus project has been successfully delivered to the client.</p>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon info">
+                            <i class="fas fa-comment-alt"></i>
+                        </div>
+                        <div class="activity-content">
+                            <h4>New client feedback received</h4>
+                            <p>2 hours ago • TechCorp provided positive feedback on our solution.</p>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon warning">
+                            <i class="fas fa-exclamation-triangle"></i>
+                        </div>
+                        <div class="activity-content">
+                            <h4>Server maintenance scheduled</h4>
+                            <p>5 hours ago • Maintenance scheduled for Sunday at 2:00 AM.</p>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon">
+                            <i class="fas fa-user-plus"></i>
+                        </div>
+                        <div class="activity-content">
+                            <h4>New team member added</h4>
+                            <p>Yesterday • Sarah Johnson joined the development team.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="dashboard-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Wiz Tech Solutions</h3>
+                <p>Transforming businesses with innovative technology solutions since 2015.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Mbarara city opposite lake view hotel</p>
+                <p><i class="fas fa-phone"></i> Block 3 room 45</p>
+                <p><i class="fas fa-envelope"></i> info@wiztech.com</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="services.html">Services</a>
+                <a href="projects.html">Projects</a>
+                <a href="team.html">Our Team</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Wiz Tech Solutions. All rights reserved. | <a href="privacy.html">Privacy Policy</a></p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Get current user from localStorage
+            const currentUser = localStorage.getItem('currentUser') || 'Guest User';
+            document.getElementById('userName').textContent = currentUser;
+            
+            // Set profile picture
+            const profilePic = document.getElementById('profilePic');
+            // If you have a profile.jpg in the same folder, use this:
+            // profilePic.src = 'profile.jpg';
+            
+            // For demo, we'll use Unsplash image
+            // In your actual implementation, replace with: profilePic.src = 'profile.jpg';
+            
+            // Check if user is logged in
+            if (!localStorage.getItem('currentUser')) {
+                alert('Please login first');
+                window.location.href = 'index.html';
+            }
+        });
+    </script>
+</body>
+</html>
